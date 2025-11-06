@@ -1,0 +1,179 @@
+
+h3 {
+position: relative;
+font-family:'Sacramento';
+right:50px;
+font-size: 80px;
+opacity: 0.65;
+}
+
+.wallpaper2{
+    position: fixed;
+    width: 100%;
+    height:100%;
+    top: 0;
+    left: 0;
+    z-index: -1;
+}
+
+.formulary{
+    position: absolute;
+    justify-content: center;
+    top: 20%;
+    left: 43%;
+
+}
+
+input{
+    background-color: #fd99;
+    padding: 5px 8px;
+    color: #b69cf8;
+    border-style: none;
+    opacity: 0.88;
+    border-bottom: 1.5px solid #a21;
+    letter-spacing: 1px;
+ 
+   
+}
+
+
+
+::placeholder{color: #b69cf8;}
+
+.i1{
+    
+    
+    width: 55%;
+    height:19px;
+}
+
+.button1{
+    padding: 5px 10px;
+    border-radius: 3px;
+    border-style: none;
+    border-bottom: 2px solid #a21;
+    border-right: 2px solid #a21;
+    font-size: 16.5px;
+    top: 30px;
+    background-color:#ffdd85 ;
+    color:brown;
+    opacity: 0.8;
+    letter-spacing: 1px;
+}
+
+.button1:hover{
+    opacity: 0.92;
+    
+
+}
+
+*{  /* Aqui escojo a todo el texto*/
+    
+    text-decoration: none;
+    list-style: none;
+
+
+}
+
+.nav1 ul {
+    
+    font-size: 20px;
+    display: flex; /*Pone en horizontal*/
+    justify-content:right;
+    gap: 15px; /* Espacio entre los elementos*/
+    margin-top:4%; /* Espacio de arriba en 40px */
+    margin-right: 10px; /* Espacio de 20px en la derecha */
+
+
+}
+.nav1 li{
+    margin: 8px;  /* Espacio entre inicio servicios etc*/
+
+
+}
+
+.nav1 a:hover{
+    color: rgb(207, 244, 231);
+
+}
+
+
+.nav1 li:last-child:hover{
+    background:
+    transparent;
+    /*border: 2px solid aquamarin;  Borde externo */ 
+
+
+}
+
+/*Texto e img separados adecuadamente tmbn se puede hacer en html pero es menos flexible*/
+.nav1 a{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-decoration: none;
+    color: black;
+
+}
+
+.ico1{
+    margin-top: -100%;
+    
+}
+
+.ico1 {
+  width: 20px;
+  transition: .4s;
+  filter: brightness(0) invert(1); /* Convierte negro → blanco base */
+}
+
+a:hover .ico1 {
+  filter: brightness(0) saturate(100%) invert(84%) sepia(9%) saturate(640%) hue-rotate(111deg) brightness(105%) contrast(97%);
+}
+
+.ico2{
+    margin-top: -62%;
+    
+}
+
+.ico2{
+    width:25px;
+    transition:0.4s;
+    filter: brightness(0) invert(1);
+}
+
+a:hover .ico2 {
+  filter: brightness(0) saturate(100%) invert(84%) sepia(9%) saturate(640%) hue-rotate(111deg) brightness(105%) contrast(97%);
+}
+
+.ico3{
+    margin-top: -67%;
+}
+
+.ico3{
+    width:25px;
+    transition:0.4s;
+    filter: brightness(0) invert(1);
+}
+
+a:hover .ico3{
+    filter: brightness(0) saturate(100%) invert(84%) sepia(9%) saturate(640%) hue-rotate(111deg) brightness(105%) contrast(97%);
+
+}
+
+.ico5{
+    margin-top: -50px;
+}
+
+.ico5{
+    width: 25px;
+    transition: 0.4s;
+    filter: brightness(0) invert(1);
+}
+
+a:hover .ico5{
+    filter: brightness(0) saturate(100%) invert(84%) sepia(9%) saturate(640%) hue-rotate(111deg) brightness(105%) contrast(97%);
+
+
+}

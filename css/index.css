@@ -1,0 +1,163 @@
+
+
+h1{ font-family: 'Sacramento'; /* tituulo h1 se mueve independientemente de menu x q esta con margin */
+    margin-top: 22%;            /* Menu se mueve independientemente ya q esta con posicion: ; y top or left or right or down */
+    text-align: center;
+    color: rgb(8, 20, 1);
+    font-size: 90px;
+    border-radius: 4px;
+    z-index: 1;
+    
+}
+
+h2.men { font-family: 'Sacramento';
+         color: rgb(99, 80, 244);
+         font-size: 65px;
+         border-radius: 2px;  
+         margin-top: 5%;
+         margin-left: 10px;
+        
+
+}
+
+h2.women { font-family: 'Sacramento';
+           color: rgb(99, 80, 244);
+           font-size: 65px; 
+           border-radius: 2px;
+           margin-top: 10%;
+           margin-left: 10px;
+            
+}
+
+.mivideo{ 
+    position: fixed;
+    top: 0;
+    left: 0;
+    width:100%;
+    height:110%;
+    opacity: 0.6;
+    object-fit: cover; 
+    z-index: -1;
+}
+
+.capa{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height:100%;
+    background-color:rgba(221, 181, 249, 0.958);
+    opacity: 0.25;
+    z-index: 0;
+}
+
+*{  /* Aqui escojo a todo el texto*/
+    padding: 0;
+    text-decoration: none;
+    list-style: none;
+
+
+}
+
+.nav1 ul {
+    position: absolute;
+    font-size: 20px;
+    display: flex; /*Pone en horizontal*/
+    justify-content: right;
+    gap: 15px; /* Espacio entre los elementos*/
+    top:6%; /* Espacio de arriba en 40px */
+    right: 1%; /* Espacio de 20px en la derecha */
+
+
+}
+.nav1 li{
+    margin: 8px;  /* Espacio entre inicio servicios etc*/
+
+
+}
+
+.nav1 a:hover{
+    color: rgb(207, 244, 231);
+
+}
+
+
+.nav1 li:last-child:hover{
+    background:
+    transparent;
+    /*border: 2px solid aquamarine;  Borde externo */ 
+
+
+}
+
+/*Texto e img separados adecuadamente tmbn se puede hacer en html pero es menos flexible*/
+.nav1 a{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-decoration: none;
+    color: black;
+
+}
+
+.ico1{
+    margin-top: -100%;
+    
+}
+
+.ico1 {
+  width: 20px;
+  transition: .4s;
+  filter: brightness(0) invert(1); /* Convierte negro → blanco base */
+}
+
+a:hover .ico1 {
+  filter: brightness(0) saturate(100%) invert(84%) sepia(9%) saturate(640%) hue-rotate(111deg) brightness(105%) contrast(97%);
+}
+
+.ico2{
+    margin-top: -62%;
+    
+}
+
+.ico2{
+    width:25px;
+    transition:0.4s;
+    filter: brightness(0) invert(1);
+}
+
+a:hover .ico2 {
+  filter: brightness(0) saturate(100%) invert(84%) sepia(9%) saturate(640%) hue-rotate(111deg) brightness(105%) contrast(97%);
+}
+
+.ico3{
+    margin-top: -67%;
+}
+
+.ico3{
+    width:25px;
+    transition:0.4s;
+    filter: brightness(0) invert(1);
+}
+
+a:hover .ico3{
+    filter: brightness(0) saturate(100%) invert(84%) sepia(9%) saturate(640%) hue-rotate(111deg) brightness(105%) contrast(97%);
+
+}
+
+.ico5{
+    margin-top: -50px;
+}
+
+.ico5{
+    width: 25px;
+    transition: 0.4s;
+    filter: brightness(0) invert(1);
+}
+
+a:hover .ico5{
+    filter: brightness(0) saturate(100%) invert(84%) sepia(9%) saturate(640%) hue-rotate(111deg) brightness(105%) contrast(97%);
+
+
+}
